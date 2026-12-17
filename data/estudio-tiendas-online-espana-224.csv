@@ -1,0 +1,121 @@
+grupo,tipo,tiendas_del_grupo,fallo_id,fallo,tiendas_con_el_fallo,porcentaje
+Todas,total,1303,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",622,48
+Todas,total,1303,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",602,46
+Todas,total,1303,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,269,21
+Todas,total,1303,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",206,16
+Todas,total,1303,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",179,14
+Todas,total,1303,agotado,productos destacados o más vendidos que salen agotados,109,8
+Todas,total,1303,tallas,ropa o calzado sin guía de tallas a mano junto al selector,103,8
+Todas,total,1303,descuento,precios tachados o descuentos permanentes que restan valor,62,5
+Moda,sector,288,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",160,56
+Moda,sector,288,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",122,42
+Moda,sector,288,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,84,29
+Moda,sector,288,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",33,11
+Moda,sector,288,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",48,17
+Moda,sector,288,agotado,productos destacados o más vendidos que salen agotados,22,8
+Moda,sector,288,descuento,precios tachados o descuentos permanentes que restan valor,12,4
+Moda,sector,288,tallas,ropa o calzado sin guía de tallas a mano junto al selector,60,21
+Joyería,sector,223,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",118,53
+Joyería,sector,223,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",105,47
+Joyería,sector,223,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,43,19
+Joyería,sector,223,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",31,14
+Joyería,sector,223,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",36,16
+Joyería,sector,223,agotado,productos destacados o más vendidos que salen agotados,20,9
+Joyería,sector,223,descuento,precios tachados o descuentos permanentes que restan valor,12,5
+Joyería,sector,223,tallas,ropa o calzado sin guía de tallas a mano junto al selector,9,4
+Cosmética,sector,147,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",68,46
+Cosmética,sector,147,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",77,52
+Cosmética,sector,147,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,25,17
+Cosmética,sector,147,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",27,18
+Cosmética,sector,147,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",27,18
+Cosmética,sector,147,agotado,productos destacados o más vendidos que salen agotados,13,9
+Cosmética,sector,147,descuento,precios tachados o descuentos permanentes que restan valor,8,5
+Cosmética,sector,147,tallas,ropa o calzado sin guía de tallas a mano junto al selector,0,0
+Accesorios,sector,125,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",70,56
+Accesorios,sector,125,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",66,53
+Accesorios,sector,125,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,27,22
+Accesorios,sector,125,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",16,13
+Accesorios,sector,125,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",19,15
+Accesorios,sector,125,agotado,productos destacados o más vendidos que salen agotados,6,5
+Accesorios,sector,125,descuento,precios tachados o descuentos permanentes que restan valor,5,4
+Accesorios,sector,125,tallas,ropa o calzado sin guía de tallas a mano junto al selector,4,3
+Deporte,sector,105,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",51,49
+Deporte,sector,105,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",46,44
+Deporte,sector,105,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,21,20
+Deporte,sector,105,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",5,5
+Deporte,sector,105,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",16,15
+Deporte,sector,105,agotado,productos destacados o más vendidos que salen agotados,12,11
+Deporte,sector,105,descuento,precios tachados o descuentos permanentes que restan valor,6,6
+Deporte,sector,105,tallas,ropa o calzado sin guía de tallas a mano junto al selector,17,16
+Mascotas,sector,79,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",26,33
+Mascotas,sector,79,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",31,39
+Mascotas,sector,79,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,16,20
+Mascotas,sector,79,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",12,15
+Mascotas,sector,79,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",17,22
+Mascotas,sector,79,agotado,productos destacados o más vendidos que salen agotados,6,8
+Mascotas,sector,79,descuento,precios tachados o descuentos permanentes que restan valor,3,4
+Mascotas,sector,79,tallas,ropa o calzado sin guía de tallas a mano junto al selector,7,9
+Gourmet y café,sector,71,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",23,32
+Gourmet y café,sector,71,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",31,44
+Gourmet y café,sector,71,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,12,17
+Gourmet y café,sector,71,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",10,14
+Gourmet y café,sector,71,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",8,11
+Gourmet y café,sector,71,agotado,productos destacados o más vendidos que salen agotados,6,8
+Gourmet y café,sector,71,descuento,precios tachados o descuentos permanentes que restan valor,4,6
+Gourmet y café,sector,71,tallas,ropa o calzado sin guía de tallas a mano junto al selector,0,0
+Hogar y velas,sector,69,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",22,32
+Hogar y velas,sector,69,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",32,46
+Hogar y velas,sector,69,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,6,9
+Hogar y velas,sector,69,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",7,10
+Hogar y velas,sector,69,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",11,16
+Hogar y velas,sector,69,agotado,productos destacados o más vendidos que salen agotados,6,9
+Hogar y velas,sector,69,descuento,precios tachados o descuentos permanentes que restan valor,4,6
+Hogar y velas,sector,69,tallas,ropa o calzado sin guía de tallas a mano junto al selector,0,0
+Suplementos,sector,66,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",30,45
+Suplementos,sector,66,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",28,42
+Suplementos,sector,66,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,11,17
+Suplementos,sector,66,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",12,18
+Suplementos,sector,66,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",13,20
+Suplementos,sector,66,agotado,productos destacados o más vendidos que salen agotados,6,9
+Suplementos,sector,66,descuento,precios tachados o descuentos permanentes que restan valor,3,5
+Suplementos,sector,66,tallas,ropa o calzado sin guía de tallas a mano junto al selector,1,2
+Regalo y decoración,sector,50,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",13,26
+Regalo y decoración,sector,50,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",27,54
+Regalo y decoración,sector,50,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,8,16
+Regalo y decoración,sector,50,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",8,16
+Regalo y decoración,sector,50,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",7,14
+Regalo y decoración,sector,50,agotado,productos destacados o más vendidos que salen agotados,0,0
+Regalo y decoración,sector,50,descuento,precios tachados o descuentos permanentes que restan valor,3,6
+Regalo y decoración,sector,50,tallas,ropa o calzado sin guía de tallas a mano junto al selector,1,2
+Bolsos y piel,sector,44,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",23,52
+Bolsos y piel,sector,44,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",16,36
+Bolsos y piel,sector,44,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,7,16
+Bolsos y piel,sector,44,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",7,16
+Bolsos y piel,sector,44,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",1,2
+Bolsos y piel,sector,44,agotado,productos destacados o más vendidos que salen agotados,7,16
+Bolsos y piel,sector,44,descuento,precios tachados o descuentos permanentes que restan valor,0,0
+Bolsos y piel,sector,44,tallas,ropa o calzado sin guía de tallas a mano junto al selector,1,2
+Shopify,plataforma,941,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",477,51
+Shopify,plataforma,941,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",427,45
+Shopify,plataforma,941,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,184,20
+Shopify,plataforma,941,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",132,14
+Shopify,plataforma,941,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",137,15
+Shopify,plataforma,941,agotado,productos destacados o más vendidos que salen agotados,93,10
+Shopify,plataforma,941,descuento,precios tachados o descuentos permanentes que restan valor,53,6
+Shopify,plataforma,941,tallas,ropa o calzado sin guía de tallas a mano junto al selector,80,9
+WooCommerce,plataforma,259,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",105,41
+WooCommerce,plataforma,259,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",123,47
+WooCommerce,plataforma,259,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,58,22
+WooCommerce,plataforma,259,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",28,11
+WooCommerce,plataforma,259,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",48,19
+WooCommerce,plataforma,259,agotado,productos destacados o más vendidos que salen agotados,10,4
+WooCommerce,plataforma,259,descuento,precios tachados o descuentos permanentes que restan valor,7,3
+WooCommerce,plataforma,259,tallas,ropa o calzado sin guía de tallas a mano junto al selector,10,4
+PrestaShop,plataforma,74,ingles,"textos en inglés en una tienda en castellano (botones, pestañas, avisos, reseñas)",30,41
+PrestaShop,plataforma,74,erratas,"erratas o faltas de ortografía a la vista (en el titular, en la ficha o junto al botón)",39,53
+PrestaShop,plataforma,74,resenas,una ficha sin una sola reseña o valoración cerca del botón de compra,25,34
+PrestaShop,plataforma,74,plantilla,"restos de plantilla sin rellenar a la vista (pestañas sin título, textos de ejemplo del tema, variables a la vista)",13,18
+PrestaShop,plataforma,74,envio,"nada sobre envío, plazo o devoluciones junto al botón de compra",18,24
+PrestaShop,plataforma,74,agotado,productos destacados o más vendidos que salen agotados,4,5
+PrestaShop,plataforma,74,descuento,precios tachados o descuentos permanentes que restan valor,2,3
+PrestaShop,plataforma,74,tallas,ropa o calzado sin guía de tallas a mano junto al selector,9,12
